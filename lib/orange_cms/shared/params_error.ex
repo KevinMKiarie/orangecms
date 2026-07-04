@@ -8,7 +8,7 @@ defimpl Phoenix.HTML.FormData, for: Skema.Result do
       name: opts[:as],
       errors: error.errors,
       data: %{},
-      params: error.data,
+      params: error.params,
       hidden: [],
       options: opts
     }
@@ -24,7 +24,7 @@ defimpl Phoenix.HTML.FormData, for: Skema.Result do
     id = to_string(id || form.id <> "_#{field}")
     name = to_string(name || form.name <> "[#{field}]")
 
-    case error.data do
+    case error.params do
       %{^field => values} when is_list(values) ->
         Enum.map(
           prepend ++ values ++ append,

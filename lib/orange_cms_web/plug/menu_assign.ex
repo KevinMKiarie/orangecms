@@ -6,6 +6,8 @@ defmodule OrangeCmsWeb.MenuAssign do
 
   alias OrangeCmsWeb.Router.Helpers, as: Routes
 
+  def render(assigns), do: ~H""
+
   def on_mount(_, params, _session, socket) do
     project_id = params["project_id"]
 
