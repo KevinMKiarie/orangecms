@@ -39,6 +39,8 @@ module.exports = {
       white: colors.white,
       gray: colors.gray,
       yellow: colors.yellow,
+      amber: colors.amber,
+      red: colors.red,
     },
   },
   plugins: [

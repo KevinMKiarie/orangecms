@@ -34,7 +34,7 @@ Then run `fly launch`
 ## Roadmap
 
 - Project
-  - [x] Creat project
+  - [x] Create project
   - [x] Setup project flow
   - [x] Project scope query
   - [ ] Encrypt github secret
